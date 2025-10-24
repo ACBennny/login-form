@@ -7,7 +7,7 @@
 
 
     const devPage = "https://acbennny.netlify.app";
-
+    
     const usrObj = 
     {
         "fullname": null,
@@ -127,7 +127,8 @@
 
     window.onload = () =>
     {
-        document.querySelectorAll(".reset-all").forEach(elem => elem.onclick = () => document.querySelector("#form_base").innerHTML = "");
+        document.querySelectorAll(".nav-items").forEach(item => item.onclick = () => document.querySelector("#nav-menu-chbx").checked = false);
+        document.querySelectorAll(".reset-all").forEach((elem) => elem.onclick = () => document.querySelector("#form_base").innerHTML = "");
         document.querySelector(".get-started").onclick = () => init_signin_form();
     }
 
